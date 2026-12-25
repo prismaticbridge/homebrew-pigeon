@@ -1,25 +1,25 @@
 class Pigeon < Formula
   desc "The pigeon application"
   homepage "https://github.com/prismaticbridge/pigeon"
-  version "0.4.4"
+  version "0.4.5"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/prismaticbridge/pigeon/releases/download/v0.4.4/pigeon-aarch64-apple-darwin.tar.xz"
-      sha256 "acc24df583830957b9ee7c0e9b6f0745b23556b7b6a3619033ab12995e6b07ed"
+      url "https://github.com/prismaticbridge/pigeon/releases/download/v0.4.5/pigeon-aarch64-apple-darwin.tar.xz"
+      sha256 "5fc22185188cbb84a1c3fc198f748e34d8ad38180613cc68b5668978ac24d237"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/prismaticbridge/pigeon/releases/download/v0.4.4/pigeon-x86_64-apple-darwin.tar.xz"
-      sha256 "a4e1100d0957b5e4862922a68ed547ac1d7bbb1299317b9a1a07ffb7d9dbec73"
+      url "https://github.com/prismaticbridge/pigeon/releases/download/v0.4.5/pigeon-x86_64-apple-darwin.tar.xz"
+      sha256 "981102dfea629c4f9e519e11e039ea7d739e9bff1f97ca089fae4e38049dc7cf"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/prismaticbridge/pigeon/releases/download/v0.4.4/pigeon-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4eb6cd82ef30e0ea0969102f8b489590d52f5a93fd8be65088334831ee8d9b3f"
+      url "https://github.com/prismaticbridge/pigeon/releases/download/v0.4.5/pigeon-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3ea5f06185eb90bf85d21fc422da7fd3fae371bdceeeb1ecbd75feb86b444312"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/prismaticbridge/pigeon/releases/download/v0.4.4/pigeon-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0fcee36dc566e53096c67cbaac73fd75cbbe99d8b58331759a4ce9d3b760bbca"
+      url "https://github.com/prismaticbridge/pigeon/releases/download/v0.4.5/pigeon-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c9ba65b4aa0bdc9a06b2abfc1ae6804077e5d7a4a01c71f399093fba270b0c56"
     end
   end
 
